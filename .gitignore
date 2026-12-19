@@ -1,0 +1,29 @@
+# Python files generated while running the app
+__pycache__/
+*.py[cod]
+
+# Local environments and secrets
+.venv/
+venv/
+.env
+.env.*
+
+# Databases and their temporary files
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.sqlite3-*
+
+# Reports and possible private data
+*.xlsx
+*.xlsm
+*.csv
+*.txt
+!requirements.txt
+*.log
+
+# Local notes and uploaded files
+notes/
+uploads/
+data/
