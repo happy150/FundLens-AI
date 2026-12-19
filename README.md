@@ -105,4 +105,4 @@ Potential improvements include a more representative evaluation set, better hand
 
 ## Development
 
-This is a learning project developed with AI coding assistance and iterative local testing. The purpose is to understand the workflow, implementation choices, observed failures and limitations as well as the code itself.
+This is a learning project developed with iterative local testing. The purpose is to understand the workflow, implementation choices, observed failures and limitations as well as the code itself.
